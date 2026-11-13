@@ -1,33 +1,73 @@
 {
   "redirects": [
     {
+      "source": "/leistungen/aenderungen",
+      "destination": "/aenderungen/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/aenderungen/",
+      "destination": "/aenderungen/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/massanfertigungen",
+      "destination": "/massanfertigungen/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/massanfertigungen/",
+      "destination": "/massanfertigungen/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/lederarbeiten",
+      "destination": "/lederarbeiten/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/lederarbeiten/",
+      "destination": "/lederarbeiten/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/reparaturen",
+      "destination": "/reparaturen/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/reparaturen/",
+      "destination": "/reparaturen/",
+      "permanent": true
+    },
+    {
       "source": "/leistungen/hosen-kuerzen",
-      "destination": "/leistungen/aenderungen/",
+      "destination": "/aenderungen/",
       "permanent": true
     },
     {
       "source": "/leistungen/hosen-kuerzen/",
-      "destination": "/leistungen/aenderungen/",
+      "destination": "/aenderungen/",
       "permanent": true
     },
     {
       "source": "/leistungen/kleider-aendern",
-      "destination": "/leistungen/aenderungen/",
+      "destination": "/aenderungen/",
       "permanent": true
     },
     {
       "source": "/leistungen/kleider-aendern/",
-      "destination": "/leistungen/aenderungen/",
+      "destination": "/aenderungen/",
       "permanent": true
     },
     {
       "source": "/leistungen/reissverschluss-reparieren",
-      "destination": "/leistungen/reparaturen/",
+      "destination": "/reparaturen/",
       "permanent": true
     },
     {
       "source": "/leistungen/reissverschluss-reparieren/",
-      "destination": "/leistungen/reparaturen/",
+      "destination": "/reparaturen/",
       "permanent": true
     }
   ]
