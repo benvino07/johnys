@@ -1,0 +1,34 @@
+{
+  "redirects": [
+    {
+      "source": "/leistungen/hosen-kuerzen",
+      "destination": "/leistungen/aenderungen/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/hosen-kuerzen/",
+      "destination": "/leistungen/aenderungen/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/kleider-aendern",
+      "destination": "/leistungen/aenderungen/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/kleider-aendern/",
+      "destination": "/leistungen/aenderungen/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/reissverschluss-reparieren",
+      "destination": "/leistungen/reparaturen/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/reissverschluss-reparieren/",
+      "destination": "/leistungen/reparaturen/",
+      "permanent": true
+    }
+  ]
+}
